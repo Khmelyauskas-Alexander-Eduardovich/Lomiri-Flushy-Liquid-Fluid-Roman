@@ -1,0 +1,15 @@
+{
+    "name": "liquid-fluid-roman.khmelyauskas-ish",
+    "description": "See flushy fluids on your UT!",
+    "architecture": "@CLICK_ARCH@",
+    "title": "Liquid-Fluid Roman",
+    "hooks": {
+        "liquid-fluid-roman": {
+            "apparmor": "liquid-fluid-roman.apparmor",
+            "desktop":  "liquid-fluid-roman.desktop"
+        }
+    },
+    "version": "1.0.0",
+    "maintainer": "JasonWalt Bab@ <mardimusa8@gmail.com>",
+    "framework" : "@CLICK_FRAMEWORK@"
+}

@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Liquid-Fluid Roman
+Exec=webapp-container --app-id="liquid-fluid-roman.khmelyauskas-ish" $@ www/index.html
+Icon=assets/logo.png
+X-Lomiri-Splash-Image=assets/Splash.png
+X-Lomiri-Splash-Color=00000000
+Terminal=false
+Type=Application
+X-Lomiri-Touch=true
